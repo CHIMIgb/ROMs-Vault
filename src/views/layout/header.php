@@ -1,3 +1,10 @@
+<?php
+// Vista del panel admin (controladores que exigen sesion de administrador).
+// Se calcula aqui para mostrar en el nav del header las secciones de gestion.
+// El cargador de pagina se emite siempre desde el footer (todas las vistas).
+$currentController = $_GET['controller'] ?? '';
+$esVistaAdmin = in_array($currentController, ['admin', 'consola', 'categoria', 'emulador'], true);
+?>
 <!DOCTYPE html>
 <html lang="<?= htmlspecialchars((string) I18n::getLang()) ?>" dir="<?= I18n::isRtl() ? 'rtl' : 'ltr' ?>">
 <head>
@@ -72,7 +79,6 @@
                 </a>
                 <?php 
                 $currentUser = AuthMiddleware::getUser();
-                $esVistaAdmin = in_array($_GET['controller'] ?? '', ['admin', 'consola', 'categoria', 'emulador'], true);
                 if ($currentUser):
                 ?>
                 <a href="/admin/dashboard">

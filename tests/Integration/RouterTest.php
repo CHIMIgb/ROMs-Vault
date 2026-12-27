@@ -19,7 +19,7 @@ class RouterTest extends IntegrationTestCase {
         Server::resetCookies();
         $resp = $this->get('/auth/login');
         $this->assertSame(200, $resp['status']);
-        $this->assertStringContainsString('Acceso Administrador', $resp['body']);
+        $this->assertStringContainsString('<h2>Iniciar sesión</h2>', $resp['body']);
     }
 
     public function testRutaAdminProtegidaRedirigeSinSesion(): void {

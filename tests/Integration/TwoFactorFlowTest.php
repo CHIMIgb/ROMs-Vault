@@ -32,6 +32,16 @@ class TwoFactorFlowTest extends IntegrationTestCase {
         $this->assertSame('/auth/login', $resp['headers']['location'] ?? '');
     }
 
+    public function testVistaSegundoFactorCargaIndicadorDePagina(): void {
+        $this->loginPendiente();
+
+        $resp = $this->get('/auth/twoFactor');
+        $this->assertSame(200, $resp['status']);
+        $this->assertStringContainsString('src="public/js/views/common/page-loading.js"', $resp['body']);
+        $this->assertStringContainsString('id="rv-data-page-loading"', $resp['body']);
+        $this->assertStringContainsString('Cargando...', $resp['body']);
+    }
+
     public function testSegundoFactorRechazaCodigoIncorrecto(): void {
         $this->loginPendiente();
 

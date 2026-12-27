@@ -24,9 +24,6 @@ require_once __DIR__ . '/../../../config/IntlHelper.php';
 <div class="admin-header">
     <h2><?= t('admin.consola.titulo') ?></h2>
     <div class="admin-header-actions">
-        <a href="/admin/dashboard" class="btn-primary">
-            <i data-i="arrow-left"></i> <?= t('admin.consola.dashboard') ?>
-        </a>
         <a href="/consola/add" class="btn-primary">
             <i data-i="plus"></i> <?= t('admin.consola.nueva') ?>
         </a>

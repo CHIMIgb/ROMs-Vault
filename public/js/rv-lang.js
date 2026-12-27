@@ -156,6 +156,22 @@
             return;
         }
         if (cur.nodeType !== 1) return; // comentarios y otros: ignorar
+
+        // Las islas JSON (<script type="application/json" id="rv-data-...">)
+        // también se traducen en servidor: actualizarlas para que los scripts
+        // que las relean bajo demanda (p. ej. el cargador de página del admin)
+        // usen el idioma nuevo. Los scripts ejecutables siguen ignorándose.
+        if (cur.tagName === 'SCRIPT') {
+            if (inc.getAttribute('type') === 'application/json'
+                && cur.getAttribute('type') === 'application/json'
+                && cur.id && cur.id.indexOf('rv-data-') === 0
+                && cur.id === inc.id
+                && cur.textContent !== inc.textContent) {
+                cur.textContent = inc.textContent;
+            }
+            return;
+        }
+
         if (shouldSkip(cur)) return;
 
         for (var k = 0; k < ATTRS.length; k++) {
