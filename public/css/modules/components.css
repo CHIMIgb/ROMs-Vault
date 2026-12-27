@@ -128,9 +128,9 @@
     50%       { opacity: 0.3; }
 }
 
-/* ===== CARGADOR DE PAGINA (ADMIN Y CATALOGO) ===== */
-/* Al navegar entre vistas del panel o del catalogo se oculta el contenido
-   actual de <main> y se muestra este estado mientras llega la nueva pagina SSR. */
+/* ===== CARGADOR DE PAGINA (TODAS LAS VISTAS) ===== */
+/* Al navegar entre vistas se oculta el contenido actual de <main> y se
+   muestra este estado mientras llega la nueva pagina SSR. */
 .rv-main--loading > :not(.rv-page-loader) {
     display: none;
 }
@@ -401,6 +401,51 @@
 }
 /* C1 ola 3: botón a ancho completo (formularios auth) */
 .btn-block { width: 100%; }
+
+/* Estado de envío del botón (login): oculta el icono y muestra un spinner
+   pixel-art compacto (mismo anillo 3x3 del cargador de pagina). */
+.btn-primary.is-loading svg.pxi,
+.btn-primary.is-loading i[data-i] {
+    display: none;
+}
+
+.btn-primary:disabled {
+    cursor: progress;
+    opacity: 0.85;
+}
+
+.btn-primary:disabled:hover {
+    background: var(--slate);
+    transform: none;
+    box-shadow: var(--raise-shadow);
+}
+
+.btn-spinner {
+    display: inline-grid;
+    grid-template-columns: repeat(3, 4px);
+    grid-template-rows: repeat(3, 4px);
+    gap: 1px;
+    vertical-align: middle;
+    margin-inline-end: 0.4em;
+}
+
+.btn-spinner .rv-page-loader__dot {
+    width: 4px;
+    height: 4px;
+    background: var(--cream-dark);
+    animation-name: btnDotPulse;
+}
+
+@keyframes btnDotPulse {
+    0%    { background: var(--cream-light); }
+    12.5% { background: var(--cream-dark); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-spinner .rv-page-loader__dot {
+        animation: none;
+    }
+}
 
 .btn-edit {
     padding: 0.35rem 0.7rem;
