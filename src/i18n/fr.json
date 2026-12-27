@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "Vérification en deux étapes en attente.",
     "nav.catalogo": "Catalogue",
     "nav.cerrar_sesion": "Se déconnecter",
+    "nav.dashboard": "Tableau de bord",
     "nav.panel_admin": "Panneau Admin",
     "play.aviso_streaming": "Il s'agit d'une grande ISO ({tamano}). Elle sera chargée en streaming direct dans l'émulateur. Le chargement initial peut prendre quelques secondes selon votre connexion.",
     "play.cargando_rom": "Chargement de la ROM depuis le serveur…",
@@ -591,5 +592,10 @@
     "play.error_juego_no_existe": "Erreur : le jeu demandé n'existe pas dans la base de données.",
     "component.idiomas_count": "{count} langues",
     "component.idiomas_varios": "Plusieurs langues",
-    "component.idiomas_todos": "Toutes les langues"
+    "component.idiomas_todos": "Toutes les langues",
+    "admin.dashboard.acciones": "Actions rapides",
+    "nav.consolas": "Consoles",
+    "nav.emuladores": "Émulateurs",
+    "nav.categorias": "Catégories",
+    "nav.2fa": "Sécurité 2FA"
 }

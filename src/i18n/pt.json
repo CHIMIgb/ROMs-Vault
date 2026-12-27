@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "Verificação de dois fatores pendente.",
     "nav.catalogo": "Catálogo",
     "nav.cerrar_sesion": "Sair",
+    "nav.dashboard": "Painel",
     "nav.panel_admin": "Painel Admin",
     "play.aviso_streaming": "Esta é uma ISO grande ({tamano}). Ela será carregada em streaming direto no emulador. O carregamento inicial pode demorar alguns segundos dependendo da sua conexão.",
     "play.cargando_rom": "Carregando ROM do servidor…",
@@ -591,5 +592,10 @@
     "play.error_juego_no_existe": "Erro: o jogo solicitado não existe no banco de dados.",
     "component.idiomas_count": "{count} idiomas",
     "component.idiomas_varios": "Vários idiomas",
-    "component.idiomas_todos": "Todos os idiomas"
+    "component.idiomas_todos": "Todos os idiomas",
+    "admin.dashboard.acciones": "Ações rápidas",
+    "nav.consolas": "Consoles",
+    "nav.emuladores": "Emuladores",
+    "nav.categorias": "Categorias",
+    "nav.2fa": "Segurança 2FA"
 }

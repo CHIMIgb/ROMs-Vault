@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "2단계 인증 대기 중입니다.",
     "nav.catalogo": "카탈로그",
     "nav.cerrar_sesion": "로그아웃",
+    "nav.dashboard": "대시보드",
     "nav.panel_admin": "관리자 패널",
     "play.aviso_streaming": "이것은 큰 ISO 파일입니다({tamano}). 에뮬레이터에서 직접 스트리밍으로 로드됩니다. 초기 로드는 연결 상태에 따라 몇 초 걸릴 수 있습니다.",
     "play.cargando_rom": "서버에서 ROM을 로드하는 중…",
@@ -591,5 +592,10 @@
     "play.error_juego_no_existe": "오류: 요청한 게임이 데이터베이스에 없습니다.",
     "component.idiomas_count": "{count}개 언어",
     "component.idiomas_varios": "여러 언어",
-    "component.idiomas_todos": "모든 언어"
+    "component.idiomas_todos": "모든 언어",
+    "admin.dashboard.acciones": "빠른 작업",
+    "nav.consolas": "콘솔",
+    "nav.emuladores": "에뮬레이터",
+    "nav.categorias": "카테고리",
+    "nav.2fa": "2FA 보안"
 }

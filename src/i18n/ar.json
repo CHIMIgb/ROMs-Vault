@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "التحقق بخطوتين معلق.",
     "nav.catalogo": "الكتالوج",
     "nav.cerrar_sesion": "تسجيل الخروج",
+    "nav.dashboard": "لوحة التحكم",
     "nav.panel_admin": "لوحة الإدارة",
     "play.aviso_streaming": "هذا ملف ISO كبير ({tamano}). سيتم تحميله بالتدفق المباشر في المحاكي. قد يستغرق التحميل الأولي بضع ثوانٍ حسب اتصالك.",
     "play.cargando_rom": "جارٍ تحميل الـ ROM من الخادم...",
@@ -591,5 +592,10 @@
     "play.error_juego_no_existe": "خطأ: اللعبة المطلوبة غير موجودة في قاعدة البيانات.",
     "component.idiomas_count": "{count} لغات",
     "component.idiomas_varios": "عدة لغات",
-    "component.idiomas_todos": "جميع اللغات"
+    "component.idiomas_todos": "جميع اللغات",
+    "admin.dashboard.acciones": "إجراءات سريعة",
+    "nav.consolas": "أجهزة",
+    "nav.emuladores": "محاكيات",
+    "nav.categorias": "فئات",
+    "nav.2fa": "أمان 2FA"
 }

@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "二要素認証が保留中です。",
     "nav.catalogo": "カタログ",
     "nav.cerrar_sesion": "ログアウト",
+    "nav.dashboard": "ダッシュボード",
     "nav.panel_admin": "管理パネル",
     "play.aviso_streaming": "これは大きなISOです ({tamano})。エミュレーターに直接ストリーミングで読み込まれます。初回の読み込みは接続状況によって数秒かかることがあります。",
     "play.cargando_rom": "サーバーからROMを読み込み中…",
@@ -591,5 +592,10 @@
     "play.error_juego_no_existe": "エラー: 要求されたゲームはデータベースに存在しません。",
     "component.idiomas_count": "{count} 言語",
     "component.idiomas_varios": "複数の言語",
-    "component.idiomas_todos": "すべての言語"
+    "component.idiomas_todos": "すべての言語",
+    "admin.dashboard.acciones": "クイックアクション",
+    "nav.consolas": "コンソール",
+    "nav.emuladores": "エミュレーター",
+    "nav.categorias": "カテゴリ",
+    "nav.2fa": "2FAセキュリティ"
 }

@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "Two-factor verification pending.",
     "nav.catalogo": "Catalog",
     "nav.cerrar_sesion": "Sign out",
+    "nav.dashboard": "Dashboard",
     "nav.panel_admin": "Admin Panel",
     "play.aviso_streaming": "This is a large ISO ({tamano}). It will load via direct streaming into the emulator. The initial load may take a few seconds depending on your connection.",
     "play.cargando_rom": "Loading ROM from the server…",
@@ -591,5 +592,10 @@
     "play.error_juego_no_existe": "Error: The requested game does not exist in the database.",
     "component.idiomas_count": "{count} languages",
     "component.idiomas_varios": "Several languages",
-    "component.idiomas_todos": "All languages"
+    "component.idiomas_todos": "All languages",
+    "admin.dashboard.acciones": "Quick Actions",
+    "nav.consolas": "Consoles",
+    "nav.emuladores": "Emulators",
+    "nav.categorias": "Categories",
+    "nav.2fa": "2FA Security"
 }

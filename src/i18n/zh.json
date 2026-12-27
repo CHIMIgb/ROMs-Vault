@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "等待两步验证。",
     "nav.catalogo": "目录",
     "nav.cerrar_sesion": "退出登录",
+    "nav.dashboard": "仪表盘",
     "nav.panel_admin": "管理面板",
     "play.aviso_streaming": "这是一个大型 ISO 文件（{tamano}）。它将在模拟器中直接流式加载。首次加载可能需要几秒钟，具体取决于您的网络。",
     "play.cargando_rom": "正在从服务器加载 ROM…",
@@ -591,5 +592,10 @@
     "play.error_juego_no_existe": "错误：请求的游戏在数据库中不存在。",
     "component.idiomas_count": "{count} 种语言",
     "component.idiomas_varios": "多种语言",
-    "component.idiomas_todos": "所有语言"
+    "component.idiomas_todos": "所有语言",
+    "admin.dashboard.acciones": "快速操作",
+    "nav.consolas": "游戏机",
+    "nav.emuladores": "模拟器",
+    "nav.categorias": "分类",
+    "nav.2fa": "2FA 安全"
 }

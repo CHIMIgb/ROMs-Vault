@@ -62,7 +62,7 @@ class TwoFactorFlowTest extends IntegrationTestCase {
         // La sesión ya vale para el panel (el claim tfa=true está presente)
         $resp = $this->get('/admin/dashboard');
         $this->assertSame(200, $resp['status']);
-        $this->assertStringContainsString('Panel de Administracion', $resp['body']);
+        $this->assertStringContainsString('id="admin-results"', $resp['body']);
     }
 
     public function testTokenSinClaimTfaDeCuentaCon2faEsRechazadoPorElPanel(): void {
