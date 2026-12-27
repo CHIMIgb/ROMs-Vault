@@ -1,11 +1,12 @@
 /**
- * public/js/views/admin/page-loading.js
- * Indicador de carga al navegar entre vistas del panel admin.
+ * public/js/views/common/page-loading.js
+ * Indicador de carga al navegar entre vistas del panel admin y del catalogo.
  *
  * Solo mejora la percepcion de carga: no cambia la navegacion SSR. Al pulsar
- * un enlace interno hacia una ruta admin, oculta el contenido de <main> y
- * muestra un spinner con el texto de la isla rv-data-page-loading hasta que el
- * navegador pinta la nueva pagina.
+ * un enlace interno cuyo destino pertenece al ambito activo (isla
+ * rv-data-page-loading -> {text, scope}), oculta el contenido de <main> y
+ * muestra un spinner con el texto localizado hasta que el navegador pinta la
+ * nueva pagina.
  */
 (function () {
     'use strict';
@@ -13,14 +14,21 @@
     const dataEl = document.getElementById('rv-data-page-loading');
     if (!dataEl) return;
 
-    function leerTexto() {
+    function leerDatos() {
         try {
             const data = JSON.parse(dataEl.textContent || '{}');
-            return typeof data.text === 'string' ? data.text : '';
+            return data && typeof data === 'object' ? data : {};
         } catch (e) {
-            return '';
+            return {};
         }
     }
+
+    function leerTexto() {
+        const data = leerDatos();
+        return typeof data.text === 'string' ? data.text : '';
+    }
+
+    const scope = leerDatos().scope === 'catalog' ? 'catalog' : 'admin';
 
     const main = document.querySelector('main');
     if (!main) return;
@@ -36,6 +44,33 @@
             return ADMIN_CONTROLLERS.indexOf(ctrl) !== -1;
         }
         return false;
+    }
+
+    function esRutaCatalogo(url) {
+        const path = url.pathname;
+        const ctrl = url.searchParams.get('controller');
+        const action = url.searchParams.get('action');
+
+        // Rutas legacy por query: /?controller=home... o /index.php?controller=home...
+        if (path === '/' || path === '/index.php') {
+            if (ctrl && ctrl !== 'home') return false;
+            return action !== 'download';
+        }
+
+        // Rutas limpias del catalogo
+        if (/^\/(juego|jugar|consolas)(\/|$)/.test(path)) return true;
+
+        // Enlaces legacy /home/* (salvo la descarga firmada)
+        if (path === '/home' || path.startsWith('/home/')) {
+            if (path === '/home/download' || path.startsWith('/home/download/')) return false;
+            return true;
+        }
+
+        return false;
+    }
+
+    function esRutaInterceptable(url) {
+        return scope === 'catalog' ? esRutaCatalogo(url) : esRutaAdmin(url);
     }
 
     function debeInterceptar(event, enlace) {
@@ -58,7 +93,8 @@
             return false;
         }
         if (url.origin !== window.location.origin) return false;
-        return esRutaAdmin(url);
+        if (url.protocol !== 'http:' && url.protocol !== 'https:') return false;
+        return esRutaInterceptable(url);
     }
 
     function crearLoader() {

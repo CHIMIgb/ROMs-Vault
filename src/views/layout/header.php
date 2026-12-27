@@ -1,8 +1,12 @@
 <?php
-// Vista del panel admin (controladores que exigen sesion de administrador).
-// Se calcula aqui para reutilizarla en el nav del header y en el footer
-// (cargador de pagina al navegar entre secciones del panel).
-$esVistaAdmin = in_array($_GET['controller'] ?? '', ['admin', 'consola', 'categoria', 'emulador'], true);
+// Contexto de la vista para el layout:
+// - panel admin: controladores que exigen sesion de administrador
+// - catalogo: vistas publicas del controlador home
+// Se calculan aqui para reutilizarlos en el nav del header y en el footer
+// (cargador de pagina al navegar entre secciones).
+$currentController = $_GET['controller'] ?? '';
+$esVistaAdmin = in_array($currentController, ['admin', 'consola', 'categoria', 'emulador'], true);
+$esVistaCatalogo = $currentController === 'home';
 ?>
 <!DOCTYPE html>
 <html lang="<?= htmlspecialchars((string) I18n::getLang()) ?>" dir="<?= I18n::isRtl() ? 'rtl' : 'ltr' ?>">

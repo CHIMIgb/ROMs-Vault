@@ -128,9 +128,9 @@
     50%       { opacity: 0.3; }
 }
 
-/* ===== CARGADOR DE PAGINA (ADMIN) ===== */
-/* Al navegar entre vistas del panel se oculta el contenido actual de <main> y
-   se muestra este estado mientras llega la nueva pagina SSR. */
+/* ===== CARGADOR DE PAGINA (ADMIN Y CATALOGO) ===== */
+/* Al navegar entre vistas del panel o del catalogo se oculta el contenido
+   actual de <main> y se muestra este estado mientras llega la nueva pagina SSR. */
 .rv-main--loading > :not(.rv-page-loader) {
     display: none;
 }
