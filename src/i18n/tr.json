@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "İki faktörlü doğrulama bekliyor.",
     "nav.catalogo": "Katalog",
     "nav.cerrar_sesion": "Çıkış yap",
+    "nav.dashboard": "Panel",
     "nav.panel_admin": "Yönetici Paneli",
     "play.aviso_streaming": "Bu büyük bir ISO ({tamano}). Doğrudan emülatöre akış olarak yüklenecek. İlk yükleme bağlantınıza bağlı olarak birkaç saniye sürebilir.",
     "play.cargando_rom": "ROM sunucudan yükleniyor…",

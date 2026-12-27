@@ -72,8 +72,14 @@
                 </a>
                 <?php 
                 $currentUser = AuthMiddleware::getUser();
-                if ($currentUser): 
+                $esVistaAdmin = in_array($_GET['controller'] ?? '', ['admin', 'consola', 'categoria', 'emulador'], true);
+                if ($currentUser):
                 ?>
+                <a href="/admin/dashboard">
+                    <i data-i="dashboard" aria-hidden="true"></i>
+                    <?= t('nav.dashboard') ?>
+                </a>
+                <?php if ($esVistaAdmin): ?>
                 <a href="/consola/index">
                     <i data-i="gamepad" aria-hidden="true"></i>
                     <?= t('nav.consolas') ?>
@@ -90,9 +96,15 @@
                     <i data-i="shield-2" aria-hidden="true"></i>
                     <?= t('nav.2fa') ?>
                 </a>
+                <?php endif; ?>
                 <a href="/auth/logout">
                     <i data-i="logout"   aria-hidden="true"></i>
                     <?= t('nav.cerrar_sesion') ?>
+                </a>
+                <?php else: ?>
+                <a href="/auth/login">
+                    <i data-i="user" aria-hidden="true"></i>
+                    <?= t('auth.iniciar_sesion') ?>
                 </a>
                 <?php endif; ?>
 

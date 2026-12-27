@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "等待两步验证。",
     "nav.catalogo": "目录",
     "nav.cerrar_sesion": "退出登录",
+    "nav.dashboard": "仪表盘",
     "nav.panel_admin": "管理面板",
     "play.aviso_streaming": "这是一个大型 ISO 文件（{tamano}）。它将在模拟器中直接流式加载。首次加载可能需要几秒钟，具体取决于您的网络。",
     "play.cargando_rom": "正在从服务器加载 ROM…",

@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "Verifica in due fattori in sospeso.",
     "nav.catalogo": "Catalogo",
     "nav.cerrar_sesion": "Esci",
+    "nav.dashboard": "Dashboard",
     "nav.panel_admin": "Pannello Admin",
     "play.aviso_streaming": "Questa è una ISO grande ({tamano}). Si caricherà in streaming diretto nell'emulatore. Il caricamento iniziale può richiedere qualche secondo a seconda della tua connessione.",
     "play.cargando_rom": "Caricamento della ROM dal server…",

@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "Verificação de dois fatores pendente.",
     "nav.catalogo": "Catálogo",
     "nav.cerrar_sesion": "Sair",
+    "nav.dashboard": "Painel",
     "nav.panel_admin": "Painel Admin",
     "play.aviso_streaming": "Esta é uma ISO grande ({tamano}). Ela será carregada em streaming direto no emulador. O carregamento inicial pode demorar alguns segundos dependendo da sua conexão.",
     "play.cargando_rom": "Carregando ROM do servidor…",

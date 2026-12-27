@@ -450,6 +450,7 @@
     "msg.tfa_pendiente": "Zwei-Faktor-Authentifizierung ausstehend.",
     "nav.catalogo": "Katalog",
     "nav.cerrar_sesion": "Abmelden",
+    "nav.dashboard": "Dashboard",
     "nav.panel_admin": "Admin-Panel",
     "play.aviso_streaming": "Dies ist eine große ISO ({tamano}). Sie wird per direktem Streaming in den Emulator geladen. Je nach Verbindung kann das anfängliche Laden einige Sekunden dauern.",
     "play.cargando_rom": "ROM wird vom Server geladen…",
