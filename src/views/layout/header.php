@@ -1,3 +1,9 @@
+<?php
+// Vista del panel admin (controladores que exigen sesion de administrador).
+// Se calcula aqui para reutilizarla en el nav del header y en el footer
+// (cargador de pagina al navegar entre secciones del panel).
+$esVistaAdmin = in_array($_GET['controller'] ?? '', ['admin', 'consola', 'categoria', 'emulador'], true);
+?>
 <!DOCTYPE html>
 <html lang="<?= htmlspecialchars((string) I18n::getLang()) ?>" dir="<?= I18n::isRtl() ? 'rtl' : 'ltr' ?>">
 <head>
@@ -72,7 +78,6 @@
                 </a>
                 <?php 
                 $currentUser = AuthMiddleware::getUser();
-                $esVistaAdmin = in_array($_GET['controller'] ?? '', ['admin', 'consola', 'categoria', 'emulador'], true);
                 if ($currentUser):
                 ?>
                 <a href="/admin/dashboard">

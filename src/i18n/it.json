@@ -319,6 +319,7 @@
     "auth.usuario": "Nome utente",
     "catalog.sin_resultados": "Nessun gioco disponibile corrisponde ai filtri.",
     "catalog.vacio_titulo": "Nessun risultato",
+    "common.cargando": "Caricamento...",
     "common.saludo": "Ciao, {nombre}",
     "component.anterior": "Precedente",
     "component.descargar": "Scarica",

@@ -319,6 +319,7 @@
     "auth.usuario": "ユーザー",
     "catalog.sin_resultados": "フィルターに一致する利用可能なゲームはありません。",
     "catalog.vacio_titulo": "結果なし",
+    "common.cargando": "読み込み中...",
     "common.saludo": "こんにちは、{nombre}",
     "component.anterior": "前へ",
     "component.descargar": "ダウンロード",

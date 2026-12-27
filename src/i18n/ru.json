@@ -319,6 +319,7 @@
     "auth.usuario": "Имя пользователя",
     "catalog.sin_resultados": "Нет доступных игр, соответствующих фильтрам.",
     "catalog.vacio_titulo": "Нет результатов",
+    "common.cargando": "Загрузка...",
     "common.saludo": "Привет, {nombre}",
     "component.anterior": "Предыдущая",
     "component.descargar": "Скачать",

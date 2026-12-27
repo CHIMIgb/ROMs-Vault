@@ -319,6 +319,7 @@
     "auth.usuario": "用户名",
     "catalog.sin_resultados": "没有符合筛选条件的可用游戏。",
     "catalog.vacio_titulo": "无结果",
+    "common.cargando": "加载中...",
     "common.saludo": "你好，{nombre}",
     "component.anterior": "上一页",
     "component.descargar": "下载",

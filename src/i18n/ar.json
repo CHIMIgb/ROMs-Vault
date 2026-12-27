@@ -319,6 +319,7 @@
     "auth.usuario": "اسم المستخدم",
     "catalog.sin_resultados": "لا توجد ألعاب متاحة تطابق الفلاتر.",
     "catalog.vacio_titulo": "لا توجد نتائج",
+    "common.cargando": "جار التحميل...",
     "common.saludo": "مرحباً، {nombre}",
     "component.anterior": "السابق",
     "component.descargar": "تحميل",
