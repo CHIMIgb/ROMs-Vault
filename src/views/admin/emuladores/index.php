@@ -24,9 +24,6 @@ require_once __DIR__ . '/../../../config/IntlHelper.php';
 <div class="admin-header">
     <h2><?= t('admin.emulador.titulo') ?></h2>
     <div class="admin-header-actions">
-        <a href="/admin/dashboard" class="btn-primary">
-            <i data-i="arrow-left"></i> <?= t('admin.emulador.dashboard') ?>
-        </a>
         <a href="/emulador/add" class="btn-primary">
             <i data-i="plus"></i> <?= t('admin.emulador.nuevo') ?>
         </a>

@@ -1,9 +1,6 @@
 <!-- views/admin/tfa.php -->
 <div class="admin-header">
     <h2><?= t('admin.tfa.titulo') ?></h2>
-    <div class="admin-header-actions">
-        <a href="/admin/dashboard" class="btn-primary"><i data-i="dashboard"></i> <?= t('admin.tfa.volver_panel') ?></a>
-    </div>
 </div>
 
 <?php if ($msg): ?>
