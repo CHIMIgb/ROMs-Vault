@@ -313,8 +313,6 @@
     "ajax.sin_juegos_filtros": "適用されたフィルターに一致するゲームはありません。",
     "app.nombre": "ROMs Vault",
     "app.slogan": "ROMとISOのカタログ",
-    "auth.acceso_admin": "管理者アクセス",
-    "auth.acceso_restringido": "アクセスは許可された担当者に限定されています",
     "auth.contrasena": "パスワード",
     "auth.error_bloqueada": "ユーザー名またはパスワードが正しくありません",
     "auth.error_credenciales": "ユーザー名またはパスワードが正しくありません",

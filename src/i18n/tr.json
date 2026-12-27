@@ -313,8 +313,6 @@
     "ajax.sin_juegos_filtros": "Uygulanan filtrelerle eşleşen oyun yok.",
     "app.nombre": "ROMs Vault",
     "app.slogan": "ROM ve ISO kataloğu",
-    "auth.acceso_admin": "Yönetici erişimi",
-    "auth.acceso_restringido": "Yetkili personelle sınırlı erişim",
     "auth.contrasena": "Şifre",
     "auth.error_bloqueada": "Kullanıcı adı veya şifre yanlış",
     "auth.error_credenciales": "Kullanıcı adı veya şifre yanlış",

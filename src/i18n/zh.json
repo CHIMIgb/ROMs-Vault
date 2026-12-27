@@ -313,8 +313,6 @@
     "ajax.sin_juegos_filtros": "没有符合当前筛选条件的游戏。",
     "app.nombre": "ROMs Vault",
     "app.slogan": "ROM 与 ISO 目录",
-    "auth.acceso_admin": "管理员访问",
-    "auth.acceso_restringido": "仅限授权人员访问",
     "auth.contrasena": "密码",
     "auth.error_bloqueada": "用户名或密码错误",
     "auth.error_credenciales": "用户名或密码错误",

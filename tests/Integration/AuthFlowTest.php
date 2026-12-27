@@ -14,7 +14,9 @@ class AuthFlowTest extends IntegrationTestCase {
         $resp = $this->get('/auth/login');
 
         $this->assertSame(200, $resp['status']);
-        $this->assertStringContainsString('Acceso Administrador', $resp['body']);
+        $this->assertStringContainsString('<h2>Iniciar sesión</h2>', $resp['body']);
+        $this->assertStringNotContainsString('Acceso Administrador', $resp['body']);
+        $this->assertStringNotContainsString('Acceso restringido', $resp['body']);
         $this->assertStringContainsString('csrf_token', $resp['body']);
     }
 

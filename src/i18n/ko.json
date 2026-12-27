@@ -313,8 +313,6 @@
     "ajax.sin_juegos_filtros": "적용된 필터와 일치하는 게임이 없습니다.",
     "app.nombre": "ROMs Vault",
     "app.slogan": "ROM 및 ISO 카탈로그",
-    "auth.acceso_admin": "관리자 접근",
-    "auth.acceso_restringido": "권한 있는 직원만 접근 가능",
     "auth.contrasena": "비밀번호",
     "auth.error_bloqueada": "사용자 이름 또는 비밀번호가 잘못되었습니다",
     "auth.error_credenciales": "사용자 이름 또는 비밀번호가 잘못되었습니다",

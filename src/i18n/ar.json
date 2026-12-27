@@ -313,8 +313,6 @@
     "ajax.sin_juegos_filtros": "لا توجد ألعاب تطابق الفلاتر المطبقة.",
     "app.nombre": "ROMs Vault",
     "app.slogan": "كتالوج ROM و ISO",
-    "auth.acceso_admin": "دخول المسؤول",
-    "auth.acceso_restringido": "الدخول مقيد بالموظفين المصرح لهم",
     "auth.contrasena": "كلمة المرور",
     "auth.error_bloqueada": "اسم المستخدم أو كلمة المرور غير صحيحة",
     "auth.error_credenciales": "اسم المستخدم أو كلمة المرور غير صحيحة",

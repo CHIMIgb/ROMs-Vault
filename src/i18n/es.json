@@ -313,8 +313,6 @@
     "ajax.sin_juegos_filtros": "No hay juegos que coincidan con los filtros aplicados.",
     "app.nombre": "ROMs Vault",
     "app.slogan": "Catálogo de ROMs e ISOs",
-    "auth.acceso_admin": "Acceso Administrador",
-    "auth.acceso_restringido": "Acceso restringido a personal autorizado",
     "auth.contrasena": "Contraseña",
     "auth.error_bloqueada": "Usuario o contraseña incorrectos",
     "auth.error_credenciales": "Usuario o contraseña incorrectos",

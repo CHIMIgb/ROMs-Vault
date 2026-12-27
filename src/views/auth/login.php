@@ -1,6 +1,6 @@
 <!-- views/auth/login.php -->
 <div class="login-container">
-    <h2><?= t('auth.acceso_admin') ?></h2>
+    <h2><?= t('auth.iniciar_sesion') ?></h2>
     
     <?php if (isset($error)): ?>
         <?php 
@@ -43,10 +43,6 @@
         
         <button type="submit" class="btn-primary btn-block"><i data-i="shield-2"></i> <?= t('auth.iniciar_sesion') ?></button>
     </form>
-    
-    <div class="auth-hint">
-        <p><?= t('auth.acceso_restringido') ?></p>
-    </div>
 </div>
 
 <script src="public/js/views/auth/login.js" defer></script>
